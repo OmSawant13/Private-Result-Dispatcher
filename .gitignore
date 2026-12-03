@@ -1,0 +1,23 @@
+# Environment
+venv/
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Run-time data: student records, uploaded sheets, page images. Never commit.
+data/
+*.db
+*.pdf
+
+# Secrets
+*serviceAccount*.json
+credentials*.json

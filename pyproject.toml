@@ -1,0 +1,8 @@
+[project]
+name = "result-portal"
+version = "1.0.0"
+description = "Read a scanned result sheet, check every row, and email each student only their own result."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
